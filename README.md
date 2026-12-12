@@ -10,9 +10,15 @@ This interactive 3-page **Power BI** report analyzes Netflix's global reach, con
 ---
 
 ## 🖼️ Dashboard Pages Preview
-* **Page 1 – Executive Overview (`OVERVIEW.png`):** High-level KPIs, total titles, Movies vs. TV Shows split, and global content distribution map.
-* **Page 2 – Content & Genre Analysis (`ANALYSIS.png`):** Detailed breakdown of release trends over time, top genres, and audience maturity ratings.
-* **Page 3 – App Access & Navigation Guide (`APP ACCESS GUIDE.png`):** User-friendly navigation guide explaining slicers, filters, and interactive report features.
+
+### 1. Executive Overview
+![Executive Overview](OVERVIEW.png)
+
+### 2. Content & Genre Analysis
+![Content & Genre Analysis](ANALYSIS.png)
+
+### 3. App Access & Navigation Guide
+![App Access Guide](APP%20ACCESS%20GUIDE.png)
 
 ---
 
@@ -58,3 +64,4 @@ This interactive 3-page **Power BI** report analyzes Netflix's global reach, con
 **Anand Omprakash Kashyap**  
 *Data Analyst | Junior Data Scientist | Power BI Analyst*  
 📧 Email: kashyapandy301711@gmail.com
+
