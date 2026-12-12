@@ -14,11 +14,11 @@ This interactive 3-page **Power BI** report analyzes Netflix's global reach, con
 ### 1. Executive Overview
 ![Executive Overview](OVERVIEW.png)
 
-### 2. Content & Genre Analysis
-![Content & Genre Analysis](ANALYSIS.png)
-
-### 3. App Access & Navigation Guide
+### 2. App Access & Navigation Guide
 ![App Access Guide](APP%20ACCESS%20GUIDE.png)
+
+### 3. Content & Genre Analysis
+![Content & Genre Analysis](ANALYSIS.png)
 
 ---
 
